@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+padding: 5px 3px;
+background-color: black;
+}
+@media(max-width:1496px){
+    body{
+        padding: 10px 5px;
+    }
+.nmadir{
+    max-width: 2000px;
+    width: 100%;
+    margin: 0 auto;
+    
+    
+
+
+
+
+display: flex;
+flex-wrap: wrap;
+gap: 35px;
+
+}
+.card{
+    width: 200px;
+height: 200px;
+    background-color: red;
+
+    padding-top: 60px;
+}
+p{
+    color: white;
+    text-align: center;
+    font-size: 20px;
+
+}
+}
+@media (max-width:1237px){
+    body{
+        background-color: yellow;
+    }
+    .nmadir{
+        display: flex;
+        flex-wrap: wrap;
+        
+        width: 1460px;
+        
+        height: 600px;
+    
+        row-gap: 0px;
+        column-gap: 50px;
+
+
+    }
+    .card{
+        width: 450px;
+        height: 250px;
+
+        background-color:rgb(50, 50, 181) ;
+
+    }
+    p{
+        font-size: 20px;
+        margin-top: 60px;
+    }
+}
+@media (max-width:1064px){
+    body{
+        background-color: red;
+    }
+    .nmadir{
+        display: flex;
+        flex-wrap: wrap;
+        
+        width: 1460px;
+        
+        height: 600px;
+    
+        row-gap: 0px;
+        column-gap: 50px;
+
+
+    }
+    .card{
+        width: 350px;
+        height: 250px;
+
+        background-color:black;
+
+    }
+    p{
+        font-size: 20px;
+        color: white;
+        margin-top: 60px;
+    }
+}
+@media (max-width:919px){
+    body{
+        background-color: yellow;
+    }
+    .nmadir{
+        display: flex;
+        flex-wrap: wrap;
+        
+        width: 1080px;
+        
+        height: 600px;
+    
+        row-gap: 0px;
+        column-gap: 80px;
+
+
+    }
+    .card{
+        width: 300px;
+        height: 250px;
+
+        background-color:rgb(50, 50, 181) ;
+
+    }
+    p{
+        font-size: 20px;
+        margin-top: 60px;
+    }
+}
+@media (max-width:757px){
+    body{
+        background-color: rgb(109, 42, 109);
+    }
+    .nmadir{
+        display: flex;
+        flex-wrap: wrap;
+        
+        width: 510px;
+        gap: 5px;
+        height: 700px;
+    margin: 0 auto;
+        
+
+
+    }
+    .card{
+        width: 250px;
+        height: 250px;
+
+        background-color:rgb(214, 118, 83) ;
+
+    }
+    p{
+        font-size: 20px;
+        margin-top: 60px;
+    }
+}
+@media (max-width:505px){
+    body{
+        background-color: rgb(109, 42, 109);
+    }
+    .nmadir{
+        display: flex;
+        flex-wrap: wrap;
+        
+        width: 250px;
+        gap: 5px;
+        height: 700px;
+    margin: 0 auto;
+        
+
+
+    }
+    .card{
+        width: 250px;
+        height: 250px;
+
+        background-color:rgb(214, 118, 83) ;
+
+    }
+    p{
+        font-size: 20px;
+        margin-top: 60px;
+    }
+}
